@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "Fouto Health",
+    "slug": "fouto-health",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "fouto-health",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "bundleIdentifier": "com.fouto.health",
+      "infoPlist": {
+        "NSHealthShareUsageDescription": "Fouto lit ta fréquence cardiaque au repos et ton sommeil pour les synchroniser.",
+        "NSHealthUpdateUsageDescription": "Fouto n'écrit pas dans Apple Santé."
+      },
+      "entitlements": {
+        "com.apple.developer.healthkit": true,
+        "com.apple.developer.healthkit.access": []
+      }
+    },
+    "plugins": [
+      [
+        "react-native-health",
+        {
+          "isClinicalDataEnabled": false
+        }
+      ]
+    ],
+    "newArchEnabled": false
+  }
+}

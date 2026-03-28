@@ -1,0 +1,21 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model HealthSync {
+  id          String   @id @default(cuid())
+  userId      String   @default("default")
+  source      String   @default("apple_health")
+  capturedAt  DateTime
+  restingHr   Float?
+  sleepHours  Float?
+  rawJson     Json
+  createdAt   DateTime @default(now())
+
+  @@map("health_syncs")
+}

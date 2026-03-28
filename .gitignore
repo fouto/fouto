@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+# Next.js
+backend/.next/
+backend/out/
+
+# Expo / React Native
+mobile/.expo/
+mobile/dist/
+mobile/ios/
+mobile/android/
+
+# Prisma generated
+backend/node_modules/
+
+# OS
+.DS_Store
+*.log
